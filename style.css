@@ -485,19 +485,15 @@ footer {
 
 .about-container {
     max-width: 1100px;
+    width: 100%;
     margin: 45px auto;
-
-    display: grid;
-    grid-template-columns: 1.7fr 1fr;
-    align-items: start;
-    gap: 30px;
 }
 
 /* Journal Entry */
 
 .journal-entry {
     position: relative;
-    padding: 40px;
+    padding: 45px 55px;
 
     background-color: var(--surface);
     border: 1px solid var(--border);
@@ -530,79 +526,10 @@ footer {
     margin-bottom: 0;
 }
 
-/* Retro Developer Profile */
-
-.developer-profile {
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    text-align: left;
-}
-
-.profile-header {
-    background-color: var(--accent-dark);
-    border-bottom: 1px solid var(--border);
-
-    padding: 12px;
-    text-align: center;
-
-    font-family: var(--font-heading);
-    font-size: 22px;
-    color: var(--accent-light);
-}
-
-.profile-body {
-    padding: 25px;
-}
-
-.profile-details dt {
-    font-family: var(--font-code);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    color: var(--accent-light);
-}
-
-.profile-details dd {
-    font-size: 14px;
-    color: var(--text-primary);
-
-    margin-top: 5px;
-    margin-bottom: 18px;
-    padding-bottom: 15px;
-
-    border-bottom: 1px dashed var(--border);
-}
-
-.profile-details dd:last-child {
-    border-bottom: none;
-    margin-bottom: 0;
-    padding-bottom: 0;
-}
-
-.profile-status {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.status-dot {
-    width: 8px;
-    height: 8px;
-    flex-shrink: 0;
-
-    background-color: #A8C3A0;
-    border-radius: 50%;
-
-    box-shadow: 0 0 8px #A8C3A0;
-}
 
 /* About Section - Responsive Design */
 
 @media (max-width: 768px) {
-
-    .about-container {
-        grid-template-columns: 1fr;
-    }
 
     .journal-entry {
         padding: 25px;
@@ -614,13 +541,6 @@ footer {
    14. TECHNICAL TOOLKIT
 ================================= */
 
-.skills-section {
-    background: radial-gradient(
-        ellipse at 80% 50%,
-        #281C26,
-        var(--background) 75%
-    );
-}
 
 .section-description {
     max-width: 650px;
@@ -629,14 +549,6 @@ footer {
     font-size: 15px;
 }
 
-.toolkit-grid {
-    max-width: 1100px;
-    margin: 45px auto;
-
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-}
 
 /* Retro Window Design */
 
@@ -650,11 +562,6 @@ footer {
     text-align: left;
 }
 
-.skill-window {
-    transition: transform 0.3s,
-                border-color 0.3s,
-                box-shadow 0.3s;
-}
 
 .skill-window:hover {
     transform: translateY(-4px);
@@ -690,89 +597,9 @@ footer {
     white-space: nowrap;
 }
 
-/* Window Content */
-
-.window-body {
-    padding: 30px;
-}
-
-.skill-symbol {
-    display: block;
-
-    font-family: var(--font-code);
-    font-size: 30px;
-    color: var(--accent-light);
-
-    margin-bottom: 15px;
-}
-
-.window-body h3 {
-    font-size: 30px;
-    font-weight: 600;
-    color: var(--accent-light);
-
-    margin-bottom: 12px;
-}
-
-.window-body p {
-    font-size: 14px;
-    color: var(--text-secondary);
-    line-height: 1.8;
-}
-
-.window-body .skills-list {
-    justify-content: flex-start;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.window-body .skills-list span {
-    background-color: var(--background);
-    padding: 8px 12px;
-    font-size: 11px;
-
-    transition: background-color 0.3s,
-                border-color 0.3s;
-}
-
-.window-body .skills-list span:hover {
-    background-color: var(--accent-dark);
-    border-color: var(--accent);
-}
-
 /* =================================
    15. CURRENTLY LEARNING TERMINAL
 ================================= */
-
-.learning-window {
-    max-width: 1100px;
-    margin: 45px auto;
-}
-
-.terminal-body {
-    padding: 30px;
-    background-color: #100D10;
-
-    font-family: var(--font-code);
-    font-size: 13px;
-}
-
-.terminal-body p {
-    max-width: none;
-    margin: 0 0 12px;
-}
-
-.terminal-body .terminal-status {
-    color: #A8C3A0;
-    font-size: 11px;
-    letter-spacing: 1px;
-
-    margin-bottom: 25px;
-}
-
-.terminal-body .terminal-line {
-    color: var(--accent-light);
-}
 
 .terminal-line span {
     color: var(--accent);
@@ -788,10 +615,7 @@ footer {
 
 /* Blinking Terminal Cursor */
 
-.terminal-cursor {
-    color: var(--accent-light);
-    animation: blink 1s step-end infinite;
-}
+
 
 @keyframes blink {
     50% {
@@ -2017,7 +1841,6 @@ footer {
    ANTIQUE RETRO WINDOW DETAILS
 ================================= */
 
-.skill-window,
 .portfolio-project {
 
     border-color: #796174;
@@ -2030,7 +1853,6 @@ footer {
 
 }
 
-.skill-window .window-header,
 .portfolio-project .window-header {
 
     background: linear-gradient(
@@ -2193,6 +2015,107 @@ html {
 
 .scroll-indicator:hover {
     animation-play-state: paused;
+}
+
+
+/* =================================
+   INTERACTIVE PROJECT FILTERS
+================================= */
+
+.project-filter-panel {
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.filter-label {
+    font-family: var(--font-code);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--accent-light);
+
+    margin-bottom: 18px;
+}
+
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 10px;
+}
+
+.filter-button {
+    padding: 9px 16px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+
+    font-family: var(--font-code);
+    font-size: 11px;
+
+    color: var(--text-secondary);
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s,
+        border-color 0.3s,
+        color 0.3s,
+        box-shadow 0.3s;
+}
+
+.filter-button:hover {
+    border-color: var(--accent);
+    color: var(--accent-light);
+}
+
+.filter-button.active {
+    background-color: var(--accent-dark);
+    border-color: var(--accent-light);
+
+    color: var(--accent-light);
+
+    box-shadow: 0 0 12px rgba(
+        184, 123, 148, 0.15
+    );
+}
+
+.filter-button:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 4px;
+}
+
+.project-count {
+    margin-top: 18px;
+
+    font-family: var(--font-code);
+    font-size: 11px;
+
+    color: var(--text-secondary);
+}
+
+/* Hidden Project Cards */
+
+.portfolio-project[hidden] {
+    display: none;
+}
+
+/* Mobile Project Filters */
+
+@media (max-width: 600px) {
+
+    .project-filters {
+        gap: 8px;
+    }
+
+    .filter-button {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
 }
 
 
