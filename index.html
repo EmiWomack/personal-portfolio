@@ -100,6 +100,23 @@
                     GitHub
                 </a>
 
+
+                <button
+                    type="button"
+                    id="open-terminal"
+                    class="button-outline terminal-launch"
+                    aria-haspopup="dialog"
+                    aria-controls="portfolio-terminal">
+
+                    <span class="terminal-launch-icon" aria-hidden="true">
+                        &gt;_
+                    </span>
+
+                    Explore via Terminal
+
+                </button>
+
+
             </div>
 
         </div>
@@ -275,11 +292,10 @@
                 </p>
 
                     <ul class="project-tags">
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>Responsive Design</li>
-                        <li>Git</li>
+                        <li>Java</li>
+                        <li>Java 2D</li>
+                        <li>OOP</li>
+                        <li>NetBeans</li>
                     </ul>
 
                 <div class="project-links">
@@ -336,12 +352,13 @@
                     aesthetics.
                 </p>
 
-                <ul class="project-tags">
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>Responsive Design</li>
-                    <li>Git</li>
-                </ul>
+                    <ul class="project-tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                        <li>Git</li>
+                    </ul>
 
                 <div class="project-links">
 
@@ -708,7 +725,135 @@
         <p>&copy; 2026 Emi Womack. All rights reserved.</p>
     </footer>
 
-    <script src="script.js"></script>
+
+<!-- =================================
+     INTERACTIVE DEVELOPER TERMINAL
+================================= -->
+
+<dialog
+    id="portfolio-terminal"
+    class="portfolio-terminal"
+    aria-label="Emi's Interactive Terminal">
+
+    <!-- Terminal Title Bar -->
+
+    <div class="terminal-titlebar">
+
+        <div class="terminal-window-name">
+            <span aria-hidden="true">&gt;_</span>
+            <span>emi_terminal.exe</span>
+        </div>
+
+        <button
+            type="button"
+            id="close-terminal"
+            class="terminal-close"
+            aria-label="Close terminal">
+
+            &times;
+
+        </button>
+
+    </div>
+
+    <!-- Terminal Content -->
+        <!-- Command Output -->
+
+        <div
+            id="terminal-output"
+            class="terminal-output"
+            role="log"
+            aria-label="Terminal output"
+            aria-live="polite">
+
+            <p class="terminal-success">
+                [ OK ] Portfolio system initialized.
+            </p>
+
+            <p class="terminal-success">
+                [ OK ] Project gallery loaded.
+            </p>
+
+            <p class="terminal-welcome-message">
+                ♡ Welcome to my digital world.
+            </p>
+
+            <p>
+                Explore my portfolio through an
+                interactive command-line experience.
+            </p>
+
+            <p>
+                Type
+                <span class="terminal-highlight">help</span>
+                to view available commands.
+            </p>
+            <p class="terminal-shortcut-hint">
+            ↑ ↓ History · Tab Autocomplete · Ctrl+L Clear
+            </p>
+
+        </div>
+
+        <!-- Command Input -->
+
+        <form
+            id="terminal-form"
+            class="terminal-form">
+
+            <label
+                for="terminal-input"
+                class="terminal-prompt">
+
+                visitor@emi:~ $
+
+            </label>
+
+
+            <input
+                type="text"
+                id="terminal-input"
+                class="terminal-input"
+                placeholder="Type a command..."
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                maxlength="150">
+
+            <button
+                type="submit"
+                class="terminal-run">
+
+                Run
+
+            </button>
+
+
+        </form>
+
+    </div>
+
+    <!-- Terminal Status Bar -->
+
+    <div class="terminal-statusbar">
+
+        <div class="terminal-system-status">
+
+            <span
+                class="terminal-status-dot"
+                aria-hidden="true">
+            </span>
+
+            <span>System ready</span>
+
+        </div>
+
+        <span>Made with love ♡</span>
+
+    </div>
+
+</dialog>
+
+    <script src="./script.js"></script>
 
 </body>
 </html>
