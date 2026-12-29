@@ -1,0 +1,78 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="160"
+     height="160"
+     viewBox="0 0 160 160">
+
+    <g stroke="#B8AFBB"
+       stroke-width="1.4"
+       fill="none"
+       stroke-linecap="round">
+
+        <!-- Outer Heart -->
+
+        <path d="
+            M80 135
+            C65 120 15 88 15 48
+            C15 15 60 10 80 40
+            C100 10 145 15 145 48
+            C145 88 95 120 80 135
+            Z
+        "
+        fill="#321C29"/>
+
+        <!-- Inner Heart -->
+
+        <path d="
+            M80 119
+            C55 100 28 76 28 49
+            C28 27 58 23 80 53
+            C102 23 132 27 132 49
+            C132 76 105 100 80 119
+            Z
+        "
+        stroke="#B87B94"/>
+
+        <!-- Left Filigree -->
+
+        <path d="
+            M80 105
+            C35 85 35 45 55 45
+            C78 45 65 75 51 65
+            C42 58 55 49 60 57
+        "/>
+
+        <!-- Right Filigree -->
+
+        <path d="
+            M80 105
+            C125 85 125 45 105 45
+            C82 45 95 75 109 65
+            C118 58 105 49 100 57
+        "/>
+
+        <!-- Center Details -->
+
+        <path d="M80 55 V112"/>
+
+        <path d="
+            M80 63
+            L88 78
+            L80 93
+            L72 78
+            Z
+        "
+        fill="#482735"/>
+
+        <circle cx="80" cy="78" r="3"
+                fill="#E6B7CA"/>
+
+        <!-- Decorative Diamonds -->
+
+        <path d="M80 2 L85 12 L80 22 L75 12 Z"/>
+
+        <path d="M80 139 L85 148 L80 157 L75 148 Z"/>
+
+    </g>
+
+</svg>

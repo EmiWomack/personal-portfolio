@@ -1,0 +1,82 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="180"
+     height="240"
+     viewBox="0 0 180 240">
+
+    <defs>
+
+        <g id="ornament"
+           fill="none"
+           stroke="#796174"
+           stroke-width="1.3"
+           stroke-linecap="round">
+
+            <path d="
+                M0 -65
+                C-20 -45 -15 -20 0 -8
+                C15 -20 20 -45 0 -65
+                Z
+            "/>
+
+            <path d="
+                M0 -8
+                C-35 -60 -65 -20 -35 0
+                C-15 12 -10 -15 -28 -18
+                C-40 -20 -42 -4 -30 0
+            "/>
+
+            <path d="
+                M0 -8
+                C35 -60 65 -20 35 0
+                C15 12 10 -15 28 -18
+                C40 -20 42 -4 30 0
+            "/>
+
+            <path d="
+                M0 0
+                C-40 10 -40 45 -15 40
+                C5 35 -5 15 -18 25
+            "/>
+
+            <path d="
+                M0 0
+                C40 10 40 45 15 40
+                C-5 35 5 15 18 25
+            "/>
+
+            <path d="
+                M0 0
+                C-15 20 -12 45 0 65
+                C12 45 15 20 0 0
+            "/>
+
+            <path d="M0 -75 V75"/>
+
+            <path d="M-55 0 Q-70 -15 -75 0
+                     Q-70 15 -55 0"/>
+
+            <path d="M55 0 Q70 -15 75 0
+                     Q70 15 55 0"/>
+
+            <circle cx="0" cy="0" r="5"/>
+
+            <path d="M0 -90 L4 -84
+                     L0 -78 L-4 -84 Z"/>
+
+            <path d="M0 78 L4 84
+                     L0 90 L-4 84 Z"/>
+
+        </g>
+
+    </defs>
+
+    <use href="#ornament" x="90" y="120"/>
+
+    <use href="#ornament" x="0" y="0"/>
+    <use href="#ornament" x="180" y="0"/>
+
+    <use href="#ornament" x="0" y="240"/>
+    <use href="#ornament" x="180" y="240"/>
+
+</svg>

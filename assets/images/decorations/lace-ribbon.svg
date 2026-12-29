@@ -1,0 +1,57 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64"
+     height="24"
+     viewBox="0 0 64 24">
+
+    <g fill="none"
+       stroke="#B87B94"
+       stroke-width="0.8"
+       stroke-linecap="round">
+
+        <!-- Ribbon Edges -->
+
+        <path d="M0 2 H64"/>
+        <path d="M0 5 H64"/>
+        <path d="M0 19 H64"/>
+        <path d="M0 22 H64"/>
+
+        <!-- Interwoven Threads -->
+
+        <path d="
+            M0 12
+            Q8 0 16 12
+            T32 12
+            T48 12
+            T64 12
+        "/>
+
+        <path d="
+            M0 12
+            Q8 24 16 12
+            T32 12
+            T48 12
+            T64 12
+        "/>
+
+        <!-- Decorative Diamonds -->
+
+        <path d="M8 7 L13 12 L8 17 L3 12 Z"/>
+        <path d="M24 7 L29 12 L24 17 L19 12 Z"/>
+        <path d="M40 7 L45 12 L40 17 L35 12 Z"/>
+        <path d="M56 7 L61 12 L56 17 L51 12 Z"/>
+
+        <!-- Embroidered Dots -->
+
+        <g fill="#E6B7CA" stroke="none">
+
+            <circle cx="8" cy="12" r="1.3"/>
+            <circle cx="24" cy="12" r="1.3"/>
+            <circle cx="40" cy="12" r="1.3"/>
+            <circle cx="56" cy="12" r="1.3"/>
+
+        </g>
+
+    </g>
+
+</svg>

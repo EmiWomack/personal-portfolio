@@ -1,0 +1,77 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100"
+     height="100"
+     viewBox="0 0 100 100">
+
+    <g fill="none"
+       stroke="#B8AFBB"
+       stroke-width="1.2"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <!-- Outer Corner -->
+
+        <path d="M5 95 V5 H95"/>
+
+        <path d="M10 75 V10 H75"/>
+
+        <!-- Decorative Scrolls -->
+
+        <path d="
+            M10 60
+            C10 30 45 30 40 50
+            C35 65 18 52 27 43
+            C34 37 40 46 32 49
+        "/>
+
+        <path d="
+            M60 10
+            C30 10 30 45 50 40
+            C65 35 52 18 43 27
+            C37 34 46 40 49 32
+        "/>
+
+        <!-- Decorative Leaves -->
+
+        <path d="
+            M14 30
+            Q28 10 40 14
+            Q30 28 14 30
+        "/>
+
+        <path d="
+            M30 14
+            Q10 28 14 40
+            Q28 30 30 14
+        "/>
+
+        <path d="
+            M15 75
+            Q35 63 30 52
+            Q17 58 15 75
+        "/>
+
+        <path d="
+            M75 15
+            Q63 35 52 30
+            Q58 17 75 15
+        "/>
+
+        <!-- Central Diamond -->
+
+        <path d="
+            M12 5
+            L19 12
+            L12 19
+            L5 12
+            Z
+        "
+        fill="#482735"/>
+
+        <circle cx="5" cy="95" r="2"/>
+        <circle cx="95" cy="5" r="2"/>
+
+    </g>
+
+</svg>

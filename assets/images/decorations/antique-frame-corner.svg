@@ -1,0 +1,116 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120"
+     height="120"
+     viewBox="0 0 120 120">
+
+    <defs>
+
+        <linearGradient id="silver"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+
+            <stop offset="0%" stop-color="#796174"/>
+            <stop offset="35%" stop-color="#F4E8E4"/>
+            <stop offset="65%" stop-color="#B8AFBB"/>
+            <stop offset="100%" stop-color="#796174"/>
+
+        </linearGradient>
+
+    </defs>
+
+    <g fill="none"
+       stroke="url(#silver)"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <!-- Main Frame -->
+
+        <path d="M6 114 V6 H114"
+              stroke-width="2.5"/>
+
+        <path d="M13 95 V13 H95"
+              stroke-width="1.5"/>
+
+        <path d="M20 75 V20 H75"
+              stroke-width="0.8"/>
+
+        <!-- Decorative Scrolls -->
+
+        <path d="
+            M14 65
+            C5 30 40 15 52 35
+            C65 58 30 68 28 45
+            C27 32 45 31 44 44
+            C43 51 35 51 35 44
+        "
+        stroke-width="1.5"/>
+
+        <path d="
+            M65 14
+            C30 5 15 40 35 52
+            C58 65 68 30 45 28
+            C32 27 31 45 44 44
+            C51 43 51 35 44 35
+        "
+        stroke-width="1.5"/>
+
+        <!-- Engraved Leaves -->
+
+        <path d="
+            M15 80
+            Q40 65 34 53
+            Q17 58 15 80
+            Z
+        "
+        fill="#796174"/>
+
+        <path d="
+            M80 15
+            Q65 40 53 34
+            Q58 17 80 15
+            Z
+        "
+        fill="#796174"/>
+
+        <path d="M15 80 L30 59"/>
+        <path d="M80 15 L59 30"/>
+
+        <!-- Central Ornament -->
+
+        <path d="
+            M13 2
+            L24 13
+            L13 24
+            L2 13
+            Z
+        "
+        fill="#482735"
+        stroke-width="1.5"/>
+
+        <path d="
+            M13 7
+            L19 13
+            L13 19
+            L7 13
+            Z
+        "
+        fill="#B8AFBB"/>
+
+        <!-- Engraved Beads -->
+
+        <g fill="#B8AFBB" stroke="none">
+
+            <circle cx="6" cy="85" r="2"/>
+            <circle cx="6" cy="95" r="2"/>
+            <circle cx="6" cy="105" r="2"/>
+
+            <circle cx="85" cy="6" r="2"/>
+            <circle cx="95" cy="6" r="2"/>
+            <circle cx="105" cy="6" r="2"/>
+
+        </g>
+
+    </g>
+
+</svg>

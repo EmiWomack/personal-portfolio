@@ -1,0 +1,117 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400"
+     height="85"
+     viewBox="0 0 400 85">
+
+    <defs>
+
+        <g id="flourish"
+           fill="none"
+           stroke="#B8AFBB"
+           stroke-width="1.1"
+           stroke-linecap="round"
+           stroke-linejoin="round">
+
+            <path d="
+                M190 42
+                C163 5 127 12 135 33
+                C143 51 168 38 156 24
+                C148 15 137 25 145 32
+            "/>
+
+            <path d="
+                M190 42
+                C165 70 143 69 133 51
+                C124 32 103 32 95 45
+                C85 65 114 72 116 53
+                C117 43 104 42 103 51
+            "/>
+
+            <path d="
+                M180 43
+                C140 43 120 16 85 22
+                C53 28 66 52 81 43
+                C94 34 77 25 73 35
+            "/>
+
+            <path d="
+                M133 43
+                C97 62 62 67 45 44
+                C30 23 58 12 58 32
+                C58 43 44 43 44 33
+            "/>
+
+            <path d="
+                M85 49
+                C57 62 31 56 12 42
+                Q35 39 45 44
+            "/>
+
+            <!-- Decorative Leaves -->
+
+            <path d="
+                M177 32
+                Q160 7 150 10
+                Q155 27 177 32
+            "/>
+
+            <path d="
+                M166 54
+                Q151 78 139 72
+                Q143 59 166 54
+            "/>
+
+            <path d="
+                M120 25
+                Q108 8 95 12
+                Q101 25 120 25
+            "/>
+
+            <path d="
+                M70 57
+                Q57 78 43 70
+                Q52 58 70 57
+            "/>
+
+            <circle cx="27" cy="42" r="2"/>
+            <circle cx="125" cy="15" r="2"/>
+
+        </g>
+
+    </defs>
+
+    <!-- Left Flourish -->
+
+    <use href="#flourish"/>
+
+    <!-- Mirrored Right Flourish -->
+
+    <use href="#flourish"
+         transform="translate(400 0) scale(-1 1)"/>
+
+    <!-- Central Heart -->
+
+    <path d="
+        M200 54
+        C174 36 187 22 200 36
+        C213 22 226 36 200 54
+        Z
+    "
+    fill="#482735"
+    stroke="#E6B7CA"
+    stroke-width="1.2"/>
+
+    <!-- Decorative Diamonds -->
+
+    <g fill="none"
+       stroke="#B8AFBB"
+       stroke-width="1">
+
+        <path d="M200 8 L204 16 L200 24 L196 16 Z"/>
+
+        <path d="M200 61 L204 69 L200 77 L196 69 Z"/>
+
+    </g>
+
+</svg>
